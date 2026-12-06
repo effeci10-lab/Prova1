@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nome Cognome — Archivio</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --text: #111111;
+      --muted: #666666;
+      --border: #dcdcdc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 3rem 1.5rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Courier New", Courier, monospace;
+      font-size: 15px;
+      line-height: 1.65;
+      max-width: 780px;
+    }
+
+    header {
+      margin-bottom: 3.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: 1rem;
+      font-weight: normal;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 0 0 0.75rem 0;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-right: 1.5rem;
+      border-bottom: 1px solid transparent;
+    }
+
+    nav a:hover {
+      border-bottom: 1px solid var(--text);
+    }
+
+    section {
+      margin-bottom: 4rem;
+    }
+
+    h2 {
+      font-size: 0.85rem;
+      font-weight: normal;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .statement {
+      max-width: 62ch;
+    }
+
+    /* Indice opere espandibile senza JavaScript */
+    details {
+      border-top: 1px solid var(--border);
+      padding: 0.9rem 0;
+    }
+
+    details:last-of-type {
+      border-bottom: 1px solid var(--border);
+    }
+
+    summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary:hover .work-title {
+      text-decoration: underline;
+    }
+
+    .work-meta {
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .work-content {
+      margin-top: 1.25rem;
+      padding-left: 1rem;
+      border-left: 1px solid var(--text);
+    }
+
+    .work-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1rem 0;
+      filter: grayscale(10%);
+    }
+
+    .specs {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    ul.cv-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul.cv-list li {
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+    }
+
+    a {
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nome Cognome</h1>
+    <nav>
+      <a href="#statement">Ricerca</a>
+      <a href="#opere">Indice opere</a>
+      <a href="#cv">CV</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </header>
+
+  <section id="statement">
+    <h2>Ricerca</h2>
+    <p class="statement">
+      La pratica indaga i sistemi di misurazione, l'assenza e le tracce amministrative 
+      del quotidiano attraverso testi, protocolli d'azione e archivi documentari.
+    </p>
+  </section>
+
+  <section id="opere">
+    <h2>Indice opere</h2>
+
+    <details>
+      <summary>
+        <span><span class="work-meta">2026</span> — <span class="work-title">Protocollo n. 14 (Sulla distanza)</span></span>
+        <span class="work-meta">[+]</span>
+      </summary>
+      <div class="work-content">
+        <div class="specs">Testo dattiloscritto su carta A4, timbro a secco, dimensioni variabili</div>
+        <p>
+          Istruzioni per percorrere un confine urbano senza attraversarlo. 
+          L'opera esiste esclusivamente come documento eseguibile dal lettore.
+        </p>
+        <!-- Per aggiungere un'immagine, carica il file su GitHub e togli il commento qui sotto: -->
+        <!-- <img src="opera-01.jpg" alt="Documentazione Protocollo n. 14"> -->
+      </div>
+    </details>
+
+    <details>
+      <summary>
+        <span><span class="work-meta">2025</span> — <span class="work-title">Inventario delle attese</span></span>
+        <span class="work-meta">[+]</span>
+      </summary>
+      <div class="work-content">
+        <div class="specs">Installazione sonora, 2 canali, 18'40"</div>
+        <p>
+          Registrazione ambientale dei tempi morti negli uffici pubblici raccolti 
+          nell'arco di dodici mesi.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>
+        <span><span class="work-meta">2024</span> — <span class="work-title">Senza titolo (Cancellazione)</span></span>
+        <span class="work-meta">[+]</span>
+      </summary>
+      <div class="work-content">
+        <div class="specs">Stampa ai sali d'argento, 30 × 40 cm</div>
+        <p>
+          Riproduzione fotografica di un contratto privato reso illeggibile tramite sovraesposizione.
+        </p>
+      </div>
+    </details>
+  </section>
+
+  <section id="cv">
+    <h2>Mostre selezionate / CV</h2>
+    <ul class="cv-list">
+      <li>2026 — <em>Titolo Mostra Personale</em>, Spazio Indipendente, Milano</li>
+      <li>2025 — <em>Titolo Collettiva</em>, Fondazione Arte Contemporanea, Roma</li>
+      <li>2024 — Pubblicazione: <em>Quaderno di lavoro #2</em>, Edizioni d'Artista</li>
+    </ul>
+  </section>
+
+  <footer id="contatti">
+    <p>Contatti: <a href="mailto:nome@esempio.it">nome@esempio.it</a></p>
+    <p>Archivio aggiornato al 2026. Nessun cookie, nessun tracciamento.</p>
+  </footer>
+
+</body>
+</html>
